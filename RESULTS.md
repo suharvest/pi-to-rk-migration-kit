@@ -16,6 +16,22 @@ Raw JSON logs are stored in [`benchmarks/video-decode/results/`](benchmarks/vide
 
 ---
 
+## 1b. 4-Channel 1080p15 H.264 Decode + Re-Encode (2026-11-28)
+
+Raspberry Pi 5 has no hardware H.264/H.265 encoder, forcing alert clip recording and annotated RTSP output onto CPU software encoding (`openh264enc` / `x264enc`). Rockchip RK3576 and RK3588 run both decode and encode in MPP hardware (`mppvideodec ! videoconvert ! mpph264enc`).
+
+![4-Channel H.264 Decode + Re-Encode](assets/transcode-4ch-comparison.png)
+
+| Metric (4× 1080p15 Decode + Encode) | Pi 5 (`avdec_h264` + `openh264enc`) | RK3576 (`mppvideodec` + `mpph264enc`) | RK3588 (`mppvideodec` + `mpph264enc`) |
+|---|---|---|---|
+| **Avg / Peak CPU** | **91.9% / 95.7%** | **16.9% / 28.3%** | **14.1% / 23.2%** |
+| **Encoded Output (Target 60 FPS)** | 55.9 FPS (93.2% RT) | 59.1 FPS (98.5% RT) | 59.0 FPS (98.3% RT) |
+| **Peak Temp** | 64.5°C | 45.3°C | 57.3°C |
+
+Raw JSON logs: [`transcode_pi5_4ch.json`](benchmarks/video-decode/results/transcode_pi5_4ch.json), [`transcode_rk3576_4ch.json`](benchmarks/video-decode/results/transcode_rk3576_4ch.json), [`transcode_rk3588_4ch.json`](benchmarks/video-decode/results/transcode_rk3588_4ch.json).
+
+---
+
 ## 2. Seeed Hardware BOM Comparison (USD, Nov 2026)
 
 ![Seeed Edge AI Hardware BOM Comparison](assets/bom-price-comparison.png)

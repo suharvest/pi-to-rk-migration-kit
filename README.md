@@ -18,6 +18,7 @@ Raspberry Pi 5 (BCM2712) removed hardware H.264 decoding and all hardware video 
 | **6-Ch Aggregate FPS (Target 90)** | 91.3 FPS (100% RT) | 91.3 FPS (100% RT) | 91.3 FPS (100% RT) |
 | **16-Ch Avg / Peak CPU** | **96.6% / 98.5%** | **11.5% / 27.2%** | 13.7% / 32.1% |
 | **16-Ch Aggregate FPS (Target 240)** | **146.2 FPS (60.9% RT, drops 39%)** | **243.3 FPS (100% RT)** | **243.4 FPS (100% RT)** |
+| **4-Ch Decode + Re-Encode CPU** | **91.9% avg** (`openh264enc`) | **16.9% avg** (`mpph264enc`) | **14.1% avg** (`mpph264enc`) |
 | **Peak Measured SoC Temp (16-Ch)** | 65.0°C | 47.2°C | 57.3°C |
 
 See [RESULTS.md](RESULTS.md) for raw JSON logs, full vision/voice/LLM reference-design numbers, and Seeed SKU BOM pricing.
