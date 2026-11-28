@@ -1,0 +1,81 @@
+{
+  "decoder": "avdec_h264",
+  "channels": 6,
+  "sync": true,
+  "duration_s": 10,
+  "avg_cpu_pct": 50.9,
+  "max_cpu_pct": 67.3,
+  "per_stream_fps": [
+    15.23,
+    15.2,
+    15.24,
+    15.24,
+    15.21,
+    15.21
+  ],
+  "total_fps": 91.3,
+  "target_fps": 90.0,
+  "realtime_ratio": 1.014,
+  "samples": [
+    {
+      "t": 1.0,
+      "cpu_pct": 67.3,
+      "mem_avail_mb": 3975,
+      "temp_c": 60.6
+    },
+    {
+      "t": 2.0,
+      "cpu_pct": 62.6,
+      "mem_avail_mb": 4015,
+      "temp_c": 60.0
+    },
+    {
+      "t": 3.0,
+      "cpu_pct": 47.5,
+      "mem_avail_mb": 4011,
+      "temp_c": 59.5
+    },
+    {
+      "t": 4.0,
+      "cpu_pct": 45.5,
+      "mem_avail_mb": 4012,
+      "temp_c": 59.5
+    },
+    {
+      "t": 5.0,
+      "cpu_pct": 50.5,
+      "mem_avail_mb": 4017,
+      "temp_c": 60.6
+    },
+    {
+      "t": 6.0,
+      "cpu_pct": 46.1,
+      "mem_avail_mb": 4018,
+      "temp_c": 60.0
+    },
+    {
+      "t": 7.0,
+      "cpu_pct": 46.2,
+      "mem_avail_mb": 4018,
+      "temp_c": 61.1
+    },
+    {
+      "t": 8.0,
+      "cpu_pct": 46.4,
+      "mem_avail_mb": 4021,
+      "temp_c": 61.7
+    },
+    {
+      "t": 9.0,
+      "cpu_pct": 47.8,
+      "mem_avail_mb": 4023,
+      "temp_c": 61.7
+    },
+    {
+      "t": 10.0,
+      "cpu_pct": 48.6,
+      "mem_avail_mb": 4024,
+      "temp_c": 61.1
+    }
+  ]
+}

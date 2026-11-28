@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.mp4
+results_*/
+.DS_Store

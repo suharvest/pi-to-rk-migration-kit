@@ -1,0 +1,22 @@
+# Drop-in Docker Compose template for Rockchip RK3576 / RK3588
+# Replaces Raspberry Pi /dev/hailo0 mounts with Rockchip MPP, RGA, DRM, and RKNN runtime.
+
+services:
+  edge-vision:
+    image: your-org/edge-vision:arm64
+    restart: unless-stopped
+    network_mode: host
+    devices:
+      - /dev/mpp_service:/dev/mpp_service
+      - /dev/rga:/dev/rga
+      - /dev/dri:/dev/dri
+    volumes:
+      - /usr/lib/librknnrt.so:/usr/lib/librknnrt.so:ro
+    environment:
+      - VIDEO_DECODER=mppvideodec
+      - VIDEO_ENCODER=mpph264enc
+      - NPU_RUNTIME=rknn
+
+# Note for older custom BSP kernels:
+# If Docker fails to start with nftables errors (missing CONFIG_NFT_COMPAT), run on host:
+#   sudo update-alternatives --set iptables /usr/sbin/iptables-legacy
